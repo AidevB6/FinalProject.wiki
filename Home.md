@@ -17,6 +17,6 @@
 
 # 아키텍쳐
 ## 전체 서비스 구성
-![Architecture](https://www.dropbox.com/s/voeltnc7w6sum7u/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98.jpg?dl=0)
+![Architecture](https://user-images.githubusercontent.com/58398099/131107142-95ca6fbd-9a00-412b-a3b2-fb7a3adc60c8.png)
 
 ## 추천 엔진 구성
