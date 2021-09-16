@@ -1,4 +1,4 @@
-# (프로젝트 제목)
+# 음악 편식기
 - 프로그래머스 인공지능 데브코스 2기 B-6 최종 프로젝트
 - 플레이리스트 추천 시스템
 
@@ -10,7 +10,6 @@
 - SQLite
 - Django
 - Django-REST framework
-- Docker
 - React
 - JavaScript
 - AWS EC2
